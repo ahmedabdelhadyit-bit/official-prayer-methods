@@ -1,0 +1,42 @@
+{
+  "name": "official-prayer-methods",
+  "version": "1.0.0",
+  "description": "Prayer-time formulas fitted to the official timetables of Oman (Awqaf), Morocco (Habous) and the UAE (Awqaf), within 1 minute. Built on adhan.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "test": "vitest run"
+  },
+  "keywords": [
+    "prayer times",
+    "salah",
+    "salat",
+    "namaz",
+    "adhan",
+    "islam",
+    "oman",
+    "morocco",
+    "uae",
+    "awqaf",
+    "habous",
+    "fajr",
+    "maghrib"
+  ],
+  "homepage": "https://mysalattime.com",
+  "license": "MIT",
+  "peerDependencies": {
+    "adhan": "^4.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "adhan": "^4.4.6",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
