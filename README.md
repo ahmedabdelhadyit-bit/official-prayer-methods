@@ -30,7 +30,7 @@ import { officialTimes } from 'official-prayer-methods';
 const t = officialTimes('OmanAwqaf', { lat: 23.5841, lng: 58.4078 }, { y: 2027, m: 1, d: 1 });
 
 const fmt = new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Muscat', hour: '2-digit', minute: '2-digit' });
-console.log(fmt.format(t.fajr), fmt.format(t.maghrib)); // 05:28 17:36
+console.log(fmt.format(t.fajr), fmt.format(t.maghrib)); // 05:28 17:37 (Ministry table: 05:28 17:36)
 
 // Morocco: pass the town's elevation (metres) for the best sunrise / Maghrib in high towns
 officialTimes('MoroccoHabous', { lat: 30.9189, lng: -6.8934, elev: 1140 }, { y: 2026, m: 11, d: 8 });
